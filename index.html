@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Truyền thông đa phương tiện</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor"></div>
+
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="logo">Multimedia<span>.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Trang chủ</a></li>
+        <li><a href="#about">Giới thiệu</a></li>
+        <li><a href="#skills">Kỹ năng</a></li>
+        <li><a href="#projects">Dự án</a></li>
+        <li><a href="#gallery">Hình ảnh</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+      </ul>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Mở menu">☰</button>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+
+    <div class="hero-content reveal">
+      <p class="tagline">Portfolio cá nhân</p>
+      <h1>
+        Xin chào, tôi là <br />
+        <span>Lê Hoàng Thiện Nhân</span>
+      </h1>
+      <h2>Ngành <span id="typingText"></span></h2>
+      <p class="hero-desc">
+        Tôi định hướng phát triển trong lĩnh vực truyền thông, sáng tạo nội dung,
+        thiết kế hình ảnh, sản xuất video và xây dựng các chiến dịch truyền thông số.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary">Xem dự án</a>
+        <a href="#contact" class="btn secondary">Liên hệ tôi</a>
+      </div>
+    </div>
+
+    <div class="hero-card reveal">
+      <div class="avatar-wrap">
+        <img src="assets/avatar.jpg" alt="Ảnh đại diện" />
+      </div>
+      <div class="profile-info">
+        <h3>Multimedia Creator</h3>
+        <p>Content • Design • Video • Event Media</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="section-title reveal">
+      <p>About me</p>
+      <h2>Giới thiệu bản thân</h2>
+    </div>
+
+    <div class="about-container">
+      <div class="about-text reveal">
+        <h3>Tôi yêu thích việc biến ý tưởng thành sản phẩm truyền thông có cảm xúc.</h3>
+        <p>
+          Là sinh viên ngành Truyền thông đa phương tiện, tôi quan tâm đến cách hình ảnh,
+          âm thanh, câu chữ và công nghệ kết hợp để tạo nên trải nghiệm truyền thông hiệu quả.
+          Tôi có khả năng tham gia vào quá trình lên ý tưởng, thiết kế ấn phẩm, chụp ảnh,
+          quay dựng video và hỗ trợ truyền thông sự kiện.
+        </p>
+
+        <div class="about-stats">
+          <div>
+            <strong>10+</strong>
+            <span>Dự án học tập</span>
+          </div>
+          <div>
+            <strong>5+</strong>
+            <span>Sự kiện tham gia</span>
+          </div>
+          <div>
+            <strong>3+</strong>
+            <span>Kỹ năng chính</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-box reveal">
+        <h4>Thông tin nhanh</h4>
+        <ul>
+          <li><span>Họ tên:</span> Lê Hoàng Thiện Nhân</li>
+          <li><span>Ngành:</span> Truyền thông đa phương tiện</li>
+          <li><span>Định hướng:</span> Media / Content / Design</li>
+          <li><span>Khu vực:</span> TP. Hồ Chí Minh</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section skills" id="skills">
+    <div class="section-title reveal">
+      <p>My skills</p>
+      <h2>Kỹ năng chuyên môn</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="icon">🎬</div>
+        <h3>Quay dựng video</h3>
+        <p>Biên tập video ngắn, video sự kiện, clip truyền thông và nội dung mạng xã hội.</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="icon">🎨</div>
+        <h3>Thiết kế hình ảnh</h3>
+        <p>Thiết kế poster, banner, ấn phẩm truyền thông và bộ nhận diện cơ bản.</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="icon">📱</div>
+        <h3>Sáng tạo nội dung</h3>
+        <p>Lên ý tưởng, viết caption, xây dựng tuyến bài và nội dung truyền thông số.</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="icon">📸</div>
+        <h3>Nhiếp ảnh sự kiện</h3>
+        <p>Chụp ảnh hoạt động, sự kiện cấp trường, chân dung và hậu trường truyền thông.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section projects" id="projects">
+    <div class="section-title reveal">
+      <p>Portfolio</p>
+      <h2>Dự án nổi bật</h2>
+    </div>
+
+    <div class="filter-buttons reveal">
+      <button class="filter-btn active" data-filter="all">Tất cả</button>
+      <button class="filter-btn" data-filter="design">Thiết kế</button>
+      <button class="filter-btn" data-filter="video">Video</button>
+      <button class="filter-btn" data-filter="event">Sự kiện</button>
+    </div>
+
+    <div class="project-grid" id="projectGrid"></div>
+  </section>
+
+  <section class="section gallery" id="gallery">
+    <div class="section-title reveal">
+      <p>Gallery</p>
+      <h2>Khoảnh khắc truyền thông</h2>
+    </div>
+
+    <div class="gallery-grid reveal">
+      <img src="assets/gallery1.jpg" alt="Gallery 1" />
+      <img src="assets/gallery2.jpg" alt="Gallery 2" />
+      <img src="assets/gallery3.jpg" alt="Gallery 3" />
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="contact-box reveal">
+      <p>Contact</p>
+      <h2>Hãy kết nối với tôi</h2>
+      <span>
+        Tôi luôn sẵn sàng học hỏi, cộng tác và tham gia các dự án truyền thông sáng tạo.
+      </span>
+
+      <div class="contact-actions">
+        <a href="mailto:yourmail@gmail.com" class="btn primary">Gửi Email</a>
+        <a href="https://facebook.com/" target="_blank" class="btn secondary">Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Lê Hoàng Thiện Nhân. Multimedia Portfolio.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
